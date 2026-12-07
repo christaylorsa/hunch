@@ -4,6 +4,7 @@
 
 Built for the Solana *Perps and Prediction Markets* hackathon (December 2026).
 
+- Try it live: https://hunch-g3vu.onrender.com (sign in with any email; demo mode shows the code on screen. Free hosting, so the first load can take up to a minute.)
 - Demo video: https://drive.google.com/file/d/1z4r2uoBI3aaMI9X3juHQbIW2mO67ZmP1/view?usp=sharing
 - Status: balances are play SOL held by the server; on-chain escrow (Anchor program, YES/NO as SPL mints) is next.
 
