@@ -1,0 +1,17 @@
+# One-click deploy on Render (free web service). Data lives on the instance's disk, so the demo world
+# reseeds whenever the service restarts. Play SOL only.
+services:
+  - type: web
+    name: hunch
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "22.22.0"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DEMO_AUTH
+        value: "1"
